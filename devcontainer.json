@@ -1,0 +1,9 @@
+
+{
+  "name": "Reseller Intelligence",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:20",
+  "forwardPorts": [5173],
+  "portsAttributes": { "5173": { "label": "Vite", "onAutoForward": "openBrowser" } },
+  "postCreateCommand": "npm install",
+  "postStartCommand": "echo 'Run: npm run dev -- --host'"
+}
